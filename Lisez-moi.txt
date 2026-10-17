@@ -1,0 +1,74 @@
+MON CARNET COLO — VERSION 2
+
+OUVRIR L’UTILITAIRE
+Double-cliquez sur Mon-carnet-colo.html pour l’ouvrir dans Microsoft Edge ou Google Chrome.
+Tout est intégré dans ce fichier : aucun logiciel ni connexion Internet n’est nécessaire.
+
+PRÉPARER UN DÉPART
+Le menu distingue « L’enfant » (fiche et santé), « Les séjours » (gestion des séjours partagés) et « Carnet du départ » (autorisations, trousseau, signatures et PDF).
+Sous le choix de l’enfant, un repère affiche sa photo disponible, son âge actuel en années et mois révolus et le genre renseigné. Il se met à jour lorsque vous changez d’enfant ou corrigez sa date de naissance ou son genre. L’âge est calculé à la date du jour, indépendamment des dates du séjour.
+1. Complétez la fiche de votre enfant et importez sa photo (JPEG, PNG ou WebP). Déplacez l’image et réglez le zoom pour la recadrer.
+2. Dans « Séjours », créez la colo avec son nom et ses dates. Cochez les enfants à associer : chacun obtient son propre carnet.
+3. Ouvrez le carnet de l’enfant, puis vérifiez la santé, les autorisations, le trousseau et le lieu/la date de signature.
+4. Dans « Signatures », dessinez ou importez une signature, enregistrez-la, puis choisissez « Utiliser dans ce carnet ». Deux emplacements sont disponibles.
+5. Dans « Pages & PDF », cochez les pages utiles, corrigez les champs si besoin et téléchargez le PDF. La couverture avec photo est sélectionnée par défaut.
+6. Imprimez le PDF depuis votre lecteur habituel. Le format original est A5 ; votre lecteur permet l’impression sur A4 ou de deux pages par feuille.
+
+LE DÉPART SUIVANT
+Sélectionnez l’enfant, puis cliquez sur « + Associer » pour choisir ou créer un séjour.
+Les informations habituelles, la photo et les signatures encore disponibles sont reprises. Les autorisations sont à compléter pour chaque nouveau carnet.
+Les anciens carnets restent disponibles dans la liste.
+Pour modifier une information uniquement pour ce départ, décochez « Mémoriser pour les prochains départs » avant de la modifier.
+Les corrections personnelles faites directement dans l’aperçu restent propres à ce carnet.
+
+SÉJOURS PARTAGÉS
+Un séjour contient uniquement le nom de la colo et ses dates. Sa modification met à jour tous les carnets associés ; les enfants concernés sont affichés avant l’enregistrement.
+Les modifications d’un séjour prennent effet avec son bouton d’enregistrement. Si elles sont encore en attente, le navigateur demande confirmation avant de recharger ou de fermer la page. Annulez pour les conserver et les enregistrer.
+Cliquer sur une information de séjour dans l’aperçu ouvre cet éditeur commun.
+Dupliquer un séjour prépare un nouveau séjour sans recopier ses associations.
+Une association enfant/séjour déjà présente ouvre le carnet existant.
+Retirer une association supprime son carnet, après confirmation, et conserve la fiche habituelle de l’enfant.
+Un séjour ne peut être supprimé que lorsqu’il n’a plus de carnet associé.
+
+REMPLISSAGE RAPIDE
+Dans la fiche enfant, ouvrez « Remplissage rapide » pour appliquer un nom de famille aux personnes choisies, recopier les coordonnées du responsable 1 ou reprendre des informations familiales d’un autre enfant.
+Seuls les champs vides sont remplis par défaut. Cochez l’option de remplacement pour écraser les valeurs existantes.
+La copie familiale ne reprend jamais l’identité personnelle, la santé, la photo ou les autorisations de l’autre enfant.
+
+Dans « Santé », « Reprendre des informations d’un autre enfant » propose un raccourci distinct : choisissez l’enfant source et les informations à copier.
+Le médecin et son téléphone sont sélectionnés par défaut. Les autres informations médicales peuvent être cochées séparément.
+Les champs déjà remplis, y compris les corrections dans l’aperçu, sont conservés sauf si vous cochez l’option de remplacement. Les champs vides de la source n’effacent aucune information.
+La copie respecte « Mémoriser pour les prochains départs ». Décochez cette option pour modifier uniquement le carnet ouvert. Les autres carnets et l’enfant source restent inchangés.
+
+PHOTOS ET SIGNATURES
+La photo habituelle se gère dans la fiche enfant : import, recadrage, remplacement et suppression.
+Chaque carnet conserve la photo utilisée. Après un changement dans la fiche, « Utiliser la photo de la fiche » permet de mettre à jour le carnet ouvert ; « Retirer de ce carnet » enlève uniquement sa photo.
+Le gestionnaire de signatures permet de renommer, remplacer, télécharger en PNG et supprimer les signatures.
+Les carnets conservent leur image même si l’entrée du gestionnaire est modifiée ou supprimée. Utilisez explicitement les boutons du carnet pour remplacer ou retirer ses signatures.
+Les images sont réduites avant enregistrement et incluses dans les PDF, modifiables comme figés. L’export reste possible sans photo ni signature.
+
+CONSERVER VOS DONNÉES
+Les informations sont enregistrées automatiquement dans le navigateur, sur cet appareil.
+Gardez le fichier HTML au même emplacement et utilisez le même navigateur.
+Utilisez régulièrement « Sauvegarder mes données » : le fichier JSON contient les fiches, les séjours, les carnets, les photos et les signatures.
+Ce fichier de sauvegarde n’est pas chiffré ; conservez-le dans un emplacement privé.
+« Restaurer une sauvegarde » permet de retrouver vos informations sur un autre appareil ou navigateur.
+Copier le fichier HTML seul ne copie pas vos données personnelles.
+
+PASSAGE DE LA VERSION 1 À LA VERSION 2
+À l’ouverture, les anciennes données locales sont reprises automatiquement et la couverture est ajoutée à leurs sélections de pages.
+Les séjours strictement identiques sont regroupés lorsque cela ne crée pas deux carnets du même enfant. Les corrections divergentes restent séparées.
+Toutes les corrections existantes sont conservées. Les corrections de séjour sont harmonisées lors d’une modification du séjour ou d’un rattachement explicite à un autre séjour.
+Une copie de récupération est conservée avant la migration ; elle est téléchargeable depuis le mode d’emploi de l’application.
+Les sauvegardes des versions 1 et 2 peuvent être restaurées. Restaurer remplace les données actuellement ouvertes, après confirmation.
+
+PÉRIMÈTRE DE CETTE VERSION
+Modèle fourni : carnet de liaison CCAS 2026, couverture originale (page 1) puis pages 9 à 17, soit dix pages pour un seul séjour.
+Signature principale sur les pages 12 et 14 ; seconde signature possible sur la page 14.
+Les signatures sont des images incorporées au PDF.
+Le PDF conserve par défaut des champs modifiables. Décochez l’option correspondante pour figer les réponses avant impression.
+Les justificatifs médicaux restent à joindre séparément.
+Les numéros de téléphone dans les cases du carnet sont prévus pour 10 chiffres.
+Relisez le PDF final avant de l’imprimer.
+
+Un mode d’emploi est également disponible dans l’utilitaire.

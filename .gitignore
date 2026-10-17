@@ -1,0 +1,16 @@
+# Sauvegardes et fichiers de récupération personnels, quelle que soit la version.
+sauvegarde-*.json
+recuperation-*.json
+
+# PDF remplis produits par l'application.
+Carnet-*.pdf
+
+# Photos, signatures et autres données privées sous des noms libres.
+donnees-privees/
+
+# Dépendances, journaux et fichiers locaux du système.
+node_modules/
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
