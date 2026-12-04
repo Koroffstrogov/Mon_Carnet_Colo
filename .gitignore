@@ -4,12 +4,16 @@ recuperation-*.json
 
 # PDF remplis produits par l'application.
 Carnet-*.pdf
+# Les PDF de vaccination restent des documents personnels, quel que soit leur dossier.
+*.pdf
+tmp/
 
 # Photos, signatures et autres données privées sous des noms libres.
 donnees-privees/
 
 # Dépendances, journaux et fichiers locaux du système.
 node_modules/
+.playwright-mcp/
 *.log
 Thumbs.db
 Desktop.ini

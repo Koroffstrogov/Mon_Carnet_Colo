@@ -5,29 +5,55 @@ Double-cliquez sur Mon-carnet-colo.html pour l’ouvrir dans Microsoft Edge ou G
 Tout est intégré dans ce fichier : aucun logiciel ni connexion Internet n’est nécessaire.
 
 PRÉPARER UN DÉPART
-Le menu distingue « L’enfant » (fiche et santé), « Les séjours » (gestion des séjours partagés) et « Carnet du départ » (autorisations, trousseau, signatures et PDF).
+Le menu distingue « L’enfant » (fiche et santé), « Enfants & séjours » (vue des départs et gestion des séjours partagés) et « Carnet du départ » (autorisations, trousseau, signatures et PDF).
+L'affichage privilégie les ordinateurs et portables. Le titre de la page, l'enfant et le carnet ouvert sont regroupés en haut pour laisser plus de place au formulaire. La fiche commence par l'identité ; la photo, le second responsable et l'assurance sont dans des blocs dépliables. Les deux derniers restent ouverts s'ils contiennent des informations. Le remplissage rapide se trouve après l'identité.
 Sous le choix de l’enfant, un repère affiche sa photo disponible, son âge actuel en années et mois révolus et le genre renseigné. Il se met à jour lorsque vous changez d’enfant ou corrigez sa date de naissance ou son genre. L’âge est calculé à la date du jour, indépendamment des dates du séjour.
 1. Complétez la fiche de votre enfant et importez sa photo (JPEG, PNG ou WebP). Déplacez l’image et réglez le zoom pour la recadrer.
-2. Dans « Séjours », créez la colo avec son nom et ses dates. Cochez les enfants à associer : chacun obtient son propre carnet.
+2. Dans « Enfants & séjours », créez la colo avec son nom et ses dates, puis enregistrez-la. Cliquez sur la carte de l’enfant, puis sur celle du séjour et sur « Créer le carnet ».
 3. Ouvrez le carnet de l’enfant, puis vérifiez la santé, les autorisations, le trousseau et le lieu/la date de signature.
 4. Dans « Signatures », dessinez ou importez une signature, enregistrez-la, puis choisissez « Utiliser dans ce carnet ». Deux emplacements sont disponibles.
 5. Dans « Pages & PDF », cochez les pages utiles, corrigez les champs si besoin et téléchargez le PDF. La couverture avec photo est sélectionnée par défaut.
 6. Imprimez le PDF depuis votre lecteur habituel. Le format original est A5 ; votre lecteur permet l’impression sur A4 ou de deux pages par feuille.
 
+CARNET DE VACCINATION
+Placez un PDF de vaccination par enfant dans un même dossier. Vous pouvez par exemple utiliser le dossier donnees-privees/vaccinations du projet.
+Dans « Santé », cliquez sur « Choisir le dossier ». Sélectionnez ensuite le PDF de l’enfant et cliquez sur « Associer ce PDF ». Changez d’enfant pour associer les autres fichiers ; le dossier ne se choisit qu’une fois pour la session.
+Un raccourci en haut de « Santé » rejoint directement ce bloc de vaccination.
+Dans « Pages & PDF », « Carnet de vaccination » est coché par défaut après association. Ses pages s’ajoutent à la fin du PDF final, aussi bien pour « Ouvrir le PDF final » que pour « Télécharger le PDF ». Cliquez sur cette entrée pour voir la copie. Décochez-la pour ne pas l’imprimer dans ce carnet.
+« Toutes » et « Sans trousseau » incluent aussi la vaccination ; « Aucune » la décoche. Pour imprimer seulement la vaccination, cliquez sur « Aucune », puis cochez « Carnet de vaccination ».
+L’association appartient à l’enfant et s’applique à ses différents séjours. Le choix d’imprimer ou non l’annexe reste propre à chaque carnet.
+Le navigateur peut demander de réautoriser le dossier après réouverture. Si l’accès direct n’est pas disponible, utilisez « Sélection simple du dossier » ; il faudra alors choisir le dossier à chaque session, sans refaire les associations.
+Les fichiers PDF restent dans le dossier et ne sont jamais modifiés ou supprimés par l’application. Les sauvegardes JSON conservent seulement leurs associations : gardez aussi une copie du dossier contenant les PDF.
+Un fichier introuvable ou modifié bloque l’export quand la vaccination est cochée. Retrouvez le dossier ou vérifiez la nouvelle copie, puis associez-la à nouveau dans « Santé ». Retirer une association conserve le fichier original.
+Les PDF doivent être lisibles sans mot de passe, avec au maximum 20 Mo et 100 pages. Tout fonctionne hors connexion.
+
 LE DÉPART SUIVANT
-Sélectionnez l’enfant, puis cliquez sur « + Associer » pour choisir ou créer un séjour.
+Dans « Enfants & séjours », sélectionnez l’enfant puis le séjour du prochain départ et cliquez sur « Créer le carnet ». Vous pouvez d’abord créer un séjour si nécessaire.
 Les informations habituelles, la photo et les signatures encore disponibles sont reprises. Les autorisations sont à compléter pour chaque nouveau carnet.
 Les anciens carnets restent disponibles dans la liste.
 Pour modifier une information uniquement pour ce départ, décochez « Mémoriser pour les prochains départs » avant de la modifier.
 Les corrections personnelles faites directement dans l’aperçu restent propres à ce carnet.
 
+ENFANTS & SÉJOURS
+Les enfants sont affichés à gauche, les séjours à droite. Chaque flèche représente un carnet individuel pour un enfant et un séjour. Un enfant peut avoir plusieurs séjours, et un séjour peut accueillir plusieurs enfants.
+Cliquez sur un enfant ou un séjour pour mettre ses liens en évidence. Sélectionnez les deux cartes pour créer un carnet ou utiliser « Ouvrir le carnet » si ce départ existe déjà.
+La sélection des cartes prépare votre choix ; elle n’ouvre pas le carnet à elle seule.
+Sur petit écran, les deux colonnes s’empilent et une liste permet d’ouvrir les carnets sans les flèches.
+Pour retirer un départ, sélectionnez l’enfant et le séjour concernés, puis utilisez le bouton de retrait. La confirmation rappelle que les informations propres à ce carnet seront supprimées. Les fiches de l’enfant et du séjour sont conservées.
+
+SUPPRIMER UN ENFANT
+Dans « Fiche enfant », choisissez l’enfant avec le sélecteur, puis cliquez sur « Supprimer cet enfant » en bas de sa fiche.
+La confirmation indique son nom et liste tous ses carnets avec le nom et les dates de chaque séjour. Annuler conserve les données. Confirmer supprime la fiche et tous ses carnets, en conservant les séjours, les autres enfants et leurs carnets.
+Si vous supprimez le dernier enfant, une fiche vierge est créée ; les séjours restent disponibles. Les signatures du gestionnaire et les sauvegardes déjà téléchargées sont conservées.
+
 SÉJOURS PARTAGÉS
+Sous la vue, ouvrez le bloc dépliable pour modifier le séjour sélectionné. La création et la duplication des séjours restent disponibles.
 Un séjour contient uniquement le nom de la colo et ses dates. Sa modification met à jour tous les carnets associés ; les enfants concernés sont affichés avant l’enregistrement.
 Les modifications d’un séjour prennent effet avec son bouton d’enregistrement. Si elles sont encore en attente, le navigateur demande confirmation avant de recharger ou de fermer la page. Annulez pour les conserver et les enregistrer.
 Cliquer sur une information de séjour dans l’aperçu ouvre cet éditeur commun.
 Dupliquer un séjour prépare un nouveau séjour sans recopier ses associations.
 Une association enfant/séjour déjà présente ouvre le carnet existant.
-Retirer une association supprime son carnet, après confirmation, et conserve la fiche habituelle de l’enfant.
+Retirer une association supprime son carnet, après confirmation, et conserve la fiche habituelle de l’enfant ainsi que le séjour.
 Un séjour ne peut être supprimé que lorsqu’il n’a plus de carnet associé.
 
 REMPLISSAGE RAPIDE
@@ -44,13 +70,28 @@ PHOTOS ET SIGNATURES
 La photo habituelle se gère dans la fiche enfant : import, recadrage, remplacement et suppression.
 Chaque carnet conserve la photo utilisée. Après un changement dans la fiche, « Utiliser la photo de la fiche » permet de mettre à jour le carnet ouvert ; « Retirer de ce carnet » enlève uniquement sa photo.
 Le gestionnaire de signatures permet de renommer, remplacer, télécharger en PNG et supprimer les signatures.
+Sans signature enregistrée, la création est présentée en premier. Une fois une signature disponible, la bibliothèque et les emplacements du carnet passent en premier ; l'ajout d'une autre signature et les réglages de placement se déplient à la demande.
 Les carnets conservent leur image même si l’entrée du gestionnaire est modifiée ou supprimée. Utilisez explicitement les boutons du carnet pour remplacer ou retirer ses signatures.
 Les images sont réduites avant enregistrement et incluses dans les PDF, modifiables comme figés. L’export reste possible sans photo ni signature.
+
+TROUSSEAU
+Le trousseau de base est regroupé par catégories. La liste complémentaire se déplie à la demande ; elle reste ouverte lorsqu'une quantité y est renseignée. Les articles saisis restent enregistrés comme auparavant.
+
+DOCUMENTS ET PHOTOS DE LA COLO
+« Coller le mail » retrouve automatiquement les codes et propose le carnet correspondant à chaque enfant et séjour. Copiez le mail reçu, cliquez sur ce bouton, vérifiez les associations, puis enregistrez les accès. Un même mail peut contenir plusieurs enfants.
+Si la lecture du presse-papiers est bloquée, collez le texte dans la zone prévue (Ctrl + V), puis cliquez sur « Analyser le mail ».
+Si plusieurs carnets correspondent ou si le séjour n’est pas reconnu, choisissez le bon carnet avec ses dates. Il doit déjà exister dans « Enfants & séjours ». Vous pouvez décocher un accès pour l’ignorer. Le remplacement de codes existants demande confirmation.
+L’analyse se fait sur cet appareil, même hors connexion. Le texte du mail est effacé quand vous fermez la fenêtre ; seuls les codes choisis sont conservés.
+Dans « Documents & photos », chaque carnet possède ses propres codes RegardeMonSéjour. Saisissez l’identifiant de connexion (organisateur) et le mot de passe reçus par mail. Deux enfants d’un même séjour peuvent avoir des mots de passe différents.
+Les codes s’enregistrent automatiquement. Le mot de passe est masqué ; « Afficher » permet de le vérifier. « Se connecter » ouvre le site dans un nouvel onglet en lui transmettant les deux champs. Une connexion Internet est nécessaire pour consulter le site, mais la saisie des codes reste disponible hors connexion.
+Les raccourcis « Documents & photos » du carnet et de la vue « Enfants & séjours » retrouvent l’accès correspondant. Un enfant sans séjour doit d’abord avoir un carnet.
+« Effacer les codes » demande confirmation et conserve le carnet. Les codes ne sont jamais repris pour un nouveau départ. Si vous rattachez un carnet à un autre séjour, une confirmation vous permet d’effacer les anciens codes pour saisir les nouveaux.
+Les codes restent dans le navigateur et dans les sauvegardes JSON, sans chiffrement. Ils ne sont pas imprimés dans les PDF du carnet.
 
 CONSERVER VOS DONNÉES
 Les informations sont enregistrées automatiquement dans le navigateur, sur cet appareil.
 Gardez le fichier HTML au même emplacement et utilisez le même navigateur.
-Utilisez régulièrement « Sauvegarder mes données » : le fichier JSON contient les fiches, les séjours, les carnets, les photos et les signatures.
+Utilisez régulièrement « Sauvegarder mes données » : le fichier JSON contient les fiches, les séjours, les carnets, les photos, les signatures et les codes de connexion saisis.
 Ce fichier de sauvegarde n’est pas chiffré ; conservez-le dans un emplacement privé.
 « Restaurer une sauvegarde » permet de retrouver vos informations sur un autre appareil ou navigateur.
 Copier le fichier HTML seul ne copie pas vos données personnelles.
